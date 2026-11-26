@@ -1,0 +1,377 @@
+# Standar Kegiatan Usaha dan/atau Standar Produk/Jasa — Perizinan Perkeretaapian
+
+**Sumber:** Peraturan Menteri Perhubungan Nomor PM 1 Tahun 2026 tentang Standar Kegiatan Usaha dan/atau Standar Produk/Jasa pada Penyelenggaraan Perizinan Berusaha Berbasis Risiko Sektor Transportasi.
+**Bagian:** Standar Produk/Jasa — D. Transportasi Perkeretaapian (halaman 484–512 pada PDF sumber).
+**Catatan penyusunan:** Teks diambil dari hasil OCR PDF hasil pindaian, lalu dirapikan (kesalahan OCR seperti "U saha", "marrusia" dibetulkan). Isi tidak diubah. Bagian yang tidak terbaca jelas ditandai **[VERIFIKASI]**. Definisi istilah yang sama di semua izin ditaruh sekali pada bagian "Istilah dan Definisi Umum"; definisi yang hanya ada di izin tertentu ditulis pada izin tersebut.
+
+---
+
+## Daftar Izin dan Persetujuan dalam Dokumen Ini
+
+| No | Izin / Persetujuan | Kode KBLI (sesuai dokumen) | Hlm. |
+|----|--------------------|----------------------------|------|
+| 1 | Izin Peningkatan Perkeretaapian Khusus | 49442 Angkutan Jalan Rel Wisata; 49450 Angkutan Jalan Rel Lainnya | 484–487 |
+| 2 | Izin Perpotongan dan/atau Persinggungan antara Jalur Kereta Api dengan Bangunan Lain | tidak dicantumkan | 488–490 |
+| 3 | Izin Interkoneksi Penyelenggaraan Perkeretaapian Khusus | tidak dicantumkan | 491–493 |
+| 4 | Izin Operasi Perkeretaapian Khusus | 49442 Angkutan Jalan Rel Wisata; 49450 Angkutan Jalan Rel Lainnya | 494–496 |
+| 5 | Izin Operasi Prasarana Perkeretaapian Umum | 49110 Angkutan Jalan Rel untuk Penumpang | 497–499 |
+| 6 | Izin Operasi Sarana Perkeretaapian Umum | 49110 Penumpang; 49120 Barang; 49441 Perkotaan | 500–502 |
+| 7 | Pengalihan Izin Operasi Perkeretaapian Khusus | 49442 Wisata; 49450 Lainnya | 503–505 |
+| 8 | Persetujuan Pembangunan Fasilitas Perawatan Sarana Perkeretaapian | 49110; 49120; 49441; 49442; 49450 | 506–508 |
+| 9 | Persetujuan Pengoperasian Fasilitas Perawatan Sarana Perkeretaapian | 49110; 49120; 49441; 49442; 49450 | 509–510 |
+| 10 | Persetujuan Pengoperasian Peralatan Khusus | 49110; 49120; 49441; 49442; 49450 | 511–512 |
+
+Keterangan KBLI: 49110 = Angkutan Jalan Rel untuk Penumpang; 49120 = Angkutan Jalan Rel untuk Barang; 49441 = Angkutan Jalan Rel Perkotaan; 49442 = Angkutan Jalan Rel Wisata; 49450 = Angkutan Jalan Rel Lainnya.
+
+## Ringkasan Jangka Waktu Proses (hari kerja)
+
+| Izin / Persetujuan | Jangka waktu menurut dokumen |
+|--------------------|------------------------------|
+| Peningkatan Perkeretaapian Khusus | Penerbitan 60 hari kerja. Persetujuan Dirjen atas permohonan gubernur paling lama 60 hari kerja; atas permohonan bupati/wali kota paling lama 40 hari kerja (sejak dokumen lengkap). Penambahan jumlah rangkaian kereta api: evaluasi paling lama 14 hari kerja. |
+| Perpotongan/Persinggungan | Evaluasi dan survei lapangan 30 hari kerja; izin atau penolakan paling lama 14 hari kerja setelah survei dan evaluasi. |
+| Interkoneksi Perkeretaapian Khusus | Penerbitan 60 hari kerja (kalimat sumber: "dan Direktorat Prasarana") |
+| Operasi Perkeretaapian Khusus | Penerbitan 30 hari kerja. Persetujuan Menteri atas permohonan gubernur atau bupati/wali kota paling lama 20 hari kerja. |
+| Operasi Prasarana Perkeretaapian Umum | Evaluasi paling lama 30 hari kerja; jangka waktu penerbitan 14 hari kerja. Lintas kab/kota dalam satu provinsi: evaluasi Menteri atas permohonan gubernur 14 hari kerja, penyampaian persetujuan 14 hari kerja. Dalam wilayah kab/kota: 20 hari kerja. |
+| Operasi Sarana Perkeretaapian Umum | Evaluasi paling lama 30 hari kerja setelah permohonan diterima lengkap. |
+| Pengalihan Izin Operasi Perkeretaapian Khusus | Evaluasi paling lama 30 hari kerja. Persetujuan Menteri atas permohonan gubernur atau bupati/wali kota paling lama 20 hari kerja. |
+| Persetujuan Pembangunan Fasilitas Perawatan Sarana | Evaluasi paling lama 30 hari kerja setelah permohonan lengkap. |
+| Persetujuan Pengoperasian Fasilitas Perawatan Sarana | Evaluasi paling lama 30 hari kerja setelah permohonan lengkap. |
+| Persetujuan Pengoperasian Peralatan Khusus | Evaluasi paling lama 30 hari kerja setelah permohonan lengkap. |
+
+---
+
+## Istilah dan Definisi Umum
+
+Berlaku untuk semua izin di bawah ini.
+
+1. **Pelaku Usaha** adalah orang perseorangan atau badan usaha yang melakukan usaha dan/atau kegiatan pada bidang tertentu.
+2. **Badan Usaha** adalah Badan Usaha Milik Negara, Badan Usaha Milik Daerah, atau Badan Hukum Indonesia yang khusus didirikan untuk perkeretaapian.
+3. **Nomor Induk Berusaha (NIB)** adalah bukti registrasi/pendaftaran Pelaku Usaha untuk melakukan kegiatan usaha dan sebagai identitas bagi Pelaku Usaha dalam pelaksanaan kegiatan usahanya.
+4. **Izin** adalah persetujuan Pemerintah Pusat atau Pemerintah Daerah untuk pelaksanaan kegiatan usaha yang wajib dipenuhi oleh Pelaku Usaha sebelum melaksanakan kegiatan usahanya.
+5. **Perkeretaapian** adalah satu kesatuan sistem yang terdiri atas prasarana, sarana dan sumber daya manusia serta norma, kriteria, persyaratan dan prosedur untuk penyelenggaraan transportasi Kereta Api.
+6. **Perkeretaapian Khusus** adalah perkeretaapian yang hanya digunakan untuk menunjang kegiatan pokok badan usaha tertentu dan tidak digunakan untuk melayani masyarakat umum.
+7. **Kereta Api** adalah sarana perkeretaapian dengan tenaga gerak, baik berjalan sendiri maupun dirangkaikan dengan sarana perkeretaapian lainnya, yang akan ataupun sedang bergerak di jalan rel yang terkait dengan perjalanan Kereta Api.
+8. **Prasarana Perkeretaapian** adalah jalur Kereta Api, stasiun Kereta Api, dan fasilitas operasi Kereta Api agar Kereta Api dapat dioperasikan.
+9. **Sarana Perkeretaapian** adalah kendaraan yang dapat bergerak di jalan rel.
+10. **Spesifikasi Teknis** adalah persyaratan umum, ukuran, kinerja, dan gambar teknis Prasarana Perkeretaapian dan Sarana Perkeretaapian.
+11. **Penyelenggara Prasarana Perkeretaapian** adalah pihak yang menyelenggarakan Prasarana Perkeretaapian.
+12. **Penyelenggara Sarana Perkeretaapian** adalah pihak yang menyelenggarakan Sarana Perkeretaapian.
+13. **Sertifikasi Pengujian Prasarana atau Sarana Perkeretaapian** adalah proses pemeriksaan, pengujian, untuk menetapkan kelaikan operasi Prasarana Perkeretaapian dan Sarana Perkeretaapian.
+14. **Sertifikat Uji Pertama** adalah tanda bukti ditetapkannya kelaikan operasi Prasarana Perkeretaapian atau Sarana Perkeretaapian.
+15. **Sertifikat Uji Berkala** adalah tanda bukti ditetapkannya kelaikan operasi Prasarana Perkeretaapian atau Sarana Perkeretaapian setelah memiliki Sertifikat Uji Pertama.
+16. **Sertifikat Kecakapan** adalah tanda bukti telah memenuhi persyaratan kompetensi sebagai awak sarana perkeretaapian atau tenaga operasi Prasarana Perkeretaapian.
+17. **Sertifikat Keahlian** adalah tanda bukti telah memenuhi persyaratan kompetensi sebagai tenaga penguji, tenaga pemeriksa, dan tenaga perawatan.
+
+Definisi tambahan yang hanya muncul pada izin tertentu:
+- **Penyelenggara Perkeretaapian Khusus** adalah Badan Usaha yang mengusahakan penyelenggaraan Perkeretaapian Khusus (Izin Operasi Perkeretaapian Khusus dan Pengalihan Izin Operasi Perkeretaapian Khusus).
+- **Sistem Manajemen Keselamatan Perkeretaapian** adalah bagian dari sistem manajemen penyelenggara perkeretaapian secara keseluruhan dalam rangka meningkatkan keselamatan perkeretaapian (Izin Operasi Perkeretaapian Khusus, Prasarana Umum, dan Sarana Umum).
+- **Angkutan Kereta Api** adalah kegiatan pemindahan orang dan/atau barang dari satu tempat ke tempat lain dengan menggunakan Kereta Api (Izin Operasi Sarana Perkeretaapian Umum).
+- **Fasilitas Perawatan** adalah fasilitas yang digunakan untuk mendukung pelaksanaan kegiatan Perawatan Sarana Perkeretaapian (persetujuan fasilitas perawatan).
+- **Peralatan Khusus** adalah Sarana Perkeretaapian yang tidak digunakan untuk angkutan penumpang atau barang tetapi untuk keperluan khusus antara lain berupa kereta inspeksi (lori), kereta penolong, kereta ukur, kereta derek, dan kereta pemeliharaan jalan rel (Persetujuan Pengoperasian Peralatan Khusus).
+
+---
+
+## 1. Izin Peningkatan Perkeretaapian Khusus
+
+**Halaman:** 484–487. **KBLI:** 49442 Angkutan Jalan Rel Wisata; 49450 Angkutan Jalan Rel Lainnya.
+
+### 1.1 Tujuan
+Izin Peningkatan Perkeretaapian Khusus diberikan kepada Badan Usaha sebagai persyaratan untuk melakukan peningkatan panjang jalur Kereta Api, kelas jalur Kereta Api, kelas stasiun Kereta Api, dan/atau fasilitas operasi Kereta Api, dan/atau menambah jumlah rangkaian Kereta Api khusus.
+
+### 1.2 Persyaratan
+Dalam rangka peningkatan panjang jalur Kereta Api, kelas jalur Kereta Api, kelas stasiun Kereta Api, dan/atau fasilitas operasi Kereta Api harus memenuhi persyaratan sebagai berikut:
+1. Gambar teknis, merupakan gambar desain yang memuat gambar tata letak jalur kereta api, stasiun, dan fasilitas operasi perkeretaapian khusus yang akan dibangun (denah, tapak, dan potongan) yang telah diketahui koordinatnya dan skala gambar;
+2. Data lapangan;
+3. Rancang bangun yang dibuat berdasarkan perhitungan meliputi proses: a) perencanaan; b) perancangan; c) perhitungan teknis material dan komponen;
+4. Formulir data teknis izin peningkatan;
+5. Jadwal pelaksanaan;
+6. Surat persetujuan prinsip pembangunan perkeretaapian khusus;
+7. Persyaratan yang harus diunggah oleh pelaku usaha;
+8. Spesifikasi teknis meliputi:
+   a) sistem dan komponen jalan, jembatan, dan terowongan perkeretaapian khusus yang akan dibangun;
+   b) sistem dan komponen stasiun perkeretaapian khusus yang akan dibangun;
+   c) sistem dan komponen peralatan persinyalan perkeretaapian khusus yang akan dibangun;
+   d) sistem dan komponen peralatan telekomunikasi perkeretaapian khusus yang akan dibangun;
+   e) sistem dan komponen instalasi listrik perkeretaapian khusus yang akan dibangun;
+   f) komponen dan konstruksi sarana perkeretaapian khusus yang akan dibangun;
+   g) ukuran, kinerja, dan gambar teknis sarana perkeretaapian khusus yang akan dibangun;
+9. Metode pelaksanaan;
+10. Bukti telah membebaskan tanah paling sedikit 5 (lima) persen dari total tanah yang dibutuhkan;
+11. Dalam rangka menambah jumlah rangkaian kereta api khusus harus memenuhi persyaratan sebagai berikut:
+    1) Memiliki sistem dan prosedur pengoperasian, pemeriksaan, dan perawatan sarana perkeretaapian;
+    2) Sarana perkeretaapian yang akan dioperasikan telah lulus uji pertama yang dinyatakan dengan sertifikat uji pertama;
+    3) Tersedianya awak sarana perkeretaapian, tenaga perawatan, dan tenaga pemeriksa sarana perkeretaapian yang memiliki sertifikat kecakapan.
+
+### 1.3 Ketentuan Verifikasi dan Jangka Waktu
+- Direktur Jenderal Perkeretaapian, gubernur, atau bupati/wali kota sesuai kewenangannya melakukan evaluasi terhadap dokumen persyaratan. Apabila hasil evaluasi dinyatakan telah memenuhi persyaratan sesuai peraturan perundang-undangan, maka Direktur Jenderal, gubernur, atau bupati/wali kota sesuai kewenangannya menerbitkan izin peningkatan panjang jalur Kereta Api, kelas jalur Kereta Api, kelas stasiun Kereta Api, dan/atau fasilitas operasi Kereta Api. **Jangka waktu penerbitan adalah selama 60 (enam puluh) hari kerja.**
+- **Jaringan jalur melintasi batas wilayah kabupaten/kota dalam satu provinsi:** sebelum Gubernur menerbitkan Izin Peningkatan Perkeretaapian Khusus, Gubernur harus mendapatkan persetujuan dari Direktur Jenderal Perkeretaapian. Direktur Jenderal melakukan evaluasi berdasarkan permohonan dari Gubernur paling lama 60 (enam puluh) hari kerja sejak dokumen permohonan diterima secara lengkap. Berdasarkan hasil evaluasi, Direktur Jenderal memberikan persetujuan kepada gubernur untuk menetapkan izin peningkatan perkeretaapian khusus.
+- **Jaringan jalur dalam wilayah kabupaten/kota:** sebelum Bupati/wali kota menerbitkan Izin Peningkatan Perkeretaapian Khusus, Bupati/wali kota harus mendapatkan rekomendasi persetujuan dari Gubernur. Setelah mendapatkan rekomendasi persetujuan dari gubernur, bupati/wali kota harus mendapatkan persetujuan dari Direktur Jenderal Perkeretaapian. Direktur Jenderal melakukan evaluasi berdasarkan permohonan dari Bupati/wali kota paling lama 40 (empat puluh) hari kerja sejak dokumen permohonan diterima secara lengkap. Berdasarkan hasil evaluasi, Direktur Jenderal memberikan persetujuan kepada bupati/wali kota untuk menetapkan izin peningkatan perkeretaapian khusus.
+- **Penambahan jumlah rangkaian kereta api:** Direktur Jenderal Perkeretaapian, gubernur, atau bupati/wali kota sesuai kewenangannya melakukan evaluasi paling lama 14 (empat belas) hari kerja terhadap dokumen persyaratan penambahan jumlah rangkaian kereta api. Apabila hasil evaluasi dinyatakan memenuhi persyaratan sesuai peraturan perundang-undangan, maka Direktur Jenderal, gubernur, atau bupati/wali kota sesuai kewenangannya menerbitkan izin penambahan jumlah rangkaian kereta api.
+
+### 1.4 Ketentuan Kewajiban
+Memenuhi kewajiban sesuai Standar Peningkatan Perkeretaapian Khusus. Dalam hal terdapat penambahan panjang jalur kereta api, dan/atau peningkatan atau perubahan fasilitas operasi kereta api serta penambahan sarana perkeretaapian khusus, maka penyelenggara perkeretaapian khusus harus mengajukan permohonan uji pertama.
+
+---
+
+## 2. Izin Perpotongan dan/atau Persinggungan antara Jalur Kereta Api dengan Bangunan Lain
+
+**Halaman:** 488–490. **KBLI:** tidak dicantumkan pada judul.
+
+### 2.1 Tujuan
+Izin Perpotongan dan/atau Persinggungan antara Jalur Kereta Api dengan Bangunan Lain diberikan apabila adanya pembangunan jalan, jalur Kereta Api, terusan, saluran air dan/atau prasarana lain yang memerlukan perpotongan dan/atau persinggungan dengan jalur Kereta Api.
+
+### 2.2 Persyaratan
+a. Jenis perpotongan atau persinggungan yang akan digunakan;
+b. Jadwal pelaksanaan;
+c. Gambar lokasi;
+d. Gambar teknis;
+e. Sistem pengamanan yang digunakan;
+f. Metode kerja yang digunakan.
+
+### 2.3 Ketentuan Verifikasi dan Jangka Waktu
+1. Pemohon/Badan Usaha mengajukan permohonan perpotongan dan/atau persinggungan kepada Direktur Jenderal Perkeretaapian;
+2. Direktur Jenderal Perkeretaapian melakukan evaluasi dan survei lapangan dalam waktu 30 (tiga puluh) hari kerja;
+3. Setelah dilakukan survei dan evaluasi, Direktur Jenderal Perkeretaapian menerbitkan izin atau penolakan izin paling lama 14 (empat belas) hari kerja.
+
+### 2.4 Ketentuan Kewajiban
+1. Memenuhi persyaratan teknis sesuai dengan peraturan perundangan yang berlaku, serta wajib menjamin keselamatan dan kelancaran operasional kereta api pada saat pra konstruksi, konstruksi dan pasca konstruksi;
+2. Pelaksanaan pekerjaan berpedoman kepada gambar desain yang telah disetujui oleh Direktur Jenderal Perkeretaapian;
+3. Harus dikerjakan oleh SDM yang memenuhi kualifikasi dalam bidang perkeretaapian **[VERIFIKASI: tertulis "SOM" pada OCR, kemungkinan "SDM"]**. Menyampaikan laporan triwulan kemajuan pekerjaan kepada Direktur Jenderal Perkeretaapian;
+4. Harus diberi patok/tanda atau logo yang menunjukkan identitas pemegang izin;
+5. Melakukan pemeliharaan dan/atau perawatan secara berkala dan berkesinambungan selama pekerjaan untuk menjamin keamanan konstruksi jalur kereta api dan keselamatan dan kelancaran operasi kereta api;
+6. Melaporkan hasil pemeliharaan dan perawatan kepada Direktur Jenderal Perkeretaapian;
+7. Memenuhi perizinan di bidang lingkungan hidup;
+8. Izin prinsip dari penyelenggara prasarana perkeretaapian;
+9. Analisis mengenai dampak lalu lintas jalan untuk perlintasan dan operasi Kereta Api.
+
+---
+
+## 3. Izin Interkoneksi Penyelenggaraan Perkeretaapian Khusus
+
+**Halaman:** 491–493. **KBLI:** tidak dicantumkan pada judul.
+
+### 3.1 Tujuan
+Izin Interkoneksi Penyelenggaraan Perkeretaapian Khusus diberikan kepada Badan Usaha penyelenggara perkeretaapian khusus dalam hal adanya penyambungan jalur Kereta Api khusus dengan jalur Kereta Api umum.
+
+### 3.2 Persyaratan
+a. Gambar teknis interkoneksi/penyambungan jalur Kereta Api khusus dengan jalur kereta api umum;
+b. Data lapangan prasarana yang akan disambungkan;
+c. Jadwal pelaksanaan penyambungan jalur Kereta Api khusus dengan jalur Kereta Api umum;
+d. Metode kerja interkoneksi/penyambungan jalur Kereta Api khusus dengan jalur Kereta Api umum;
+e. Peta lokasi penyambungan jalur Kereta Api khusus dengan jalur kereta umum;
+f. Sistem dan prosedur pengoperasian, pemeriksaan, dan perawatan Prasarana Perkeretaapian atau Sarana Perkeretaapian;
+g. Sertifikat Uji Pertama atau Sertifikat Uji Berkala Prasarana Perkeretaapian;
+h. Data petugas pengoperasian Prasarana Perkeretaapian, tenaga perawatan, dan tenaga pemeriksa prasarana perkeretaapian dari masing-masing pihak yang dibuktikan dengan Sertifikat Kecakapan;
+i. Perjanjian interkoneksi antara penyelenggara Perkeretaapian Khusus dengan penyelenggara Perkeretaapian Umum;
+j. Spesifikasi Teknis jalur dan fasilitas operasi perkeretaapian yang akan disambungkan telah disahkan oleh Direktur Jenderal Perkeretaapian, antara lain berupa:
+   1) sistem dan komponen jalur Kereta Api yang disambungkan;
+   2) sistem dan komponen peralatan persinyalan;
+   3) perkeretaapian yang akan disambungkan **[VERIFIKASI: butir 3) tertulis demikian pada dokumen sumber, tampak terpotong]**;
+   4) sistem dan komponen peralatan telekomunikasi yang akan disambungkan;
+   5) sistem dan komponen instalasi listrik yang akan disambungkan;
+k. Kajian mengenai kebutuhan interkoneksi berupa kelayakan ekonomis dan/atau finansial yang dapat menggambarkan efektifitas dan efisiensi apabila dilakukan interkoneksi serta pertumbuhan ekonomi dan perkembangan sistem yang diakibatkan dari interkoneksi.
+
+### 3.3 Ketentuan Verifikasi dan Jangka Waktu
+Direktur Jenderal Perkeretaapian melakukan evaluasi terhadap dokumen persyaratan dan apabila hasil evaluasi dinyatakan telah memenuhi persyaratan sesuai peraturan perundang-undangan, maka Direktur Jenderal Perkeretaapian menerbitkan izin interkoneksi perkeretaapian khusus. Jangka waktu penerbitan adalah selama 60 (enam puluh) hari kerja dan Direktorat Prasarana **[VERIFIKASI: kalimat berakhir demikian pada dokumen sumber]**.
+
+### 3.4 Ketentuan Kewajiban
+Sesuai Standar Interkoneksi Penyelenggaraan Perkeretaapian Khusus.
+
+---
+
+## 4. Izin Operasi Perkeretaapian Khusus
+
+**Halaman:** 494–496. **KBLI:** 49442 Angkutan Jalan Rel Wisata; 49450 Angkutan Jalan Rel Lainnya.
+
+### 4.1 Tujuan
+Izin Operasi Perkeretaapian Khusus diterbitkan sebagai persyaratan bagi Badan Usaha yang telah mendapatkan izin pembangunan perkeretaapian khusus untuk mengoperasikan prasarana dan sarana perkeretaapian khusus guna menunjang kegiatan pokok Badan Usaha dimaksud.
+
+### 4.2 Persyaratan
+a. Pembangunan prasarana dan pengadaan sarana Perkeretaapian Khusus telah dilaksanakan sesuai dengan persyaratan kelaikan dan telah lulus uji pertama;
+b. Menyusun sistem dan prosedur pengoperasian, pemeriksaan, dan perawatan prasarana dan sarana Perkeretaapian Khusus;
+c. Tersedianya petugas pengoperasian Prasarana Perkeretaapian, awak Sarana Perkeretaapian, tenaga perawatan serta tenaga pemeriksa prasarana dan sarana Perkeretaapian Khusus yang memiliki sertifikat kompetensi;
+d. Menyediakan fasilitas perawatan Sarana Perkeretaapian; dan
+e. Membuat dan melaksanakan Sistem Manajemen Keselamatan Perkeretaapian.
+
+Standar dan Pedoman Penyusunan dan Penerapan Sistem Manajemen Keselamatan Perkeretaapian mengacu pada Peraturan Menteri Perhubungan mengenai Sistem Manajemen Keselamatan Perkeretaapian.
+
+### 4.3 Ketentuan Verifikasi dan Jangka Waktu
+- Menteri melalui Direktur Jenderal Perkeretaapian, gubernur, atau bupati/wali kota sesuai kewenangannya melakukan evaluasi terhadap dokumen persyaratan. Apabila hasil evaluasi dinyatakan telah memenuhi persyaratan sesuai peraturan perundang-undangan, maka Menteri, gubernur, atau bupati/wali kota sesuai kewenangannya menerbitkan izin operasi perkeretaapian khusus. **Jangka waktu penerbitan adalah selama 30 (tiga puluh) hari kerja.**
+- **Jaringan jalur melintasi batas wilayah kabupaten/kota dalam satu provinsi:** sebelum gubernur menerbitkan Izin Operasi Perkeretaapian Khusus, gubernur harus mendapatkan persetujuan dari Menteri. Menteri melalui Direktur Jenderal melakukan evaluasi berdasarkan permohonan dari gubernur paling lama 20 (dua puluh) hari kerja sejak dokumen permohonan diterima secara lengkap. Berdasarkan hasil evaluasi, Menteri memberikan persetujuan kepada gubernur untuk menetapkan izin operasi.
+- **Jaringan jalur dalam wilayah kabupaten/kota:** sebelum bupati/wali kota menerbitkan Izin Operasi Perkeretaapian Khusus, bupati/wali kota harus mendapatkan rekomendasi persetujuan dari gubernur. Setelah mendapatkan rekomendasi persetujuan dari gubernur, bupati/wali kota harus mendapatkan persetujuan dari Menteri. Menteri melalui Direktur Jenderal melakukan evaluasi berdasarkan permohonan dari bupati/wali kota paling lama 20 (dua puluh) hari kerja. Berdasarkan hasil evaluasi, Menteri memberikan persetujuan kepada bupati/wali kota untuk menetapkan izin operasi.
+
+### 4.4 Ketentuan Kewajiban
+1. Menaati peraturan perundang-undangan di bidang perkeretaapian;
+2. Menaati peraturan perundang-undangan di bidang pelestarian fungsi lingkungan hidup;
+3. Bertanggung jawab atas pengoperasian perkeretaapian khusus;
+4. Melaporkan kegiatan operasional perkeretaapian khusus secara berkala kepada pemberi izin.
+
+---
+
+## 5. Izin Operasi Prasarana Perkeretaapian Umum
+
+**Halaman:** 497–499. **KBLI:** 49110 Angkutan Jalan Rel untuk Penumpang.
+
+### 5.1 Tujuan
+Izin Operasi Prasarana Perkeretaapian Umum diterbitkan sebagai persyaratan bagi Badan Usaha yang telah mendapatkan izin pembangunan penyelenggaraan prasarana perkeretaapian umum untuk mengoperasikan prasarana perkeretaapian yang telah dibangun.
+
+### 5.2 Persyaratan
+a. Prasarana Perkeretaapian yang telah dibangun telah sesuai dengan persyaratan kelaikan teknis dan operasional Prasarana Perkeretaapian dan telah lulus uji pertama yang dibuktikan dengan sertifikat kelaikan;
+b. Menyusun sistem dan prosedur pengoperasian dan perawatan Prasarana Perkeretaapian dan disahkan oleh Direktur Jenderal;
+c. Tersedianya tenaga perawatan Prasarana Perkeretaapian, tenaga pemeriksa Prasarana Perkeretaapian dan petugas pengoperasian Prasarana Perkeretaapian yang dibuktikan dengan sertifikat dan harus memenuhi kebutuhan pengoperasian prasarana perkeretaapian;
+d. Menyediakan peralatan untuk perawatan Prasarana Perkeretaapian; dan
+e. Membuat dan melaksanakan Sistem Manajemen Keselamatan Perkeretaapian.
+
+Standar dan Pedoman Penyusunan dan Penerapan Sistem Manajemen Keselamatan Perkeretaapian mengacu pada Peraturan Menteri Perhubungan mengenai Sistem Manajemen Keselamatan Perkeretaapian.
+
+### 5.3 Ketentuan Verifikasi dan Jangka Waktu
+- Menteri melalui Direktur Jenderal Perkeretaapian, gubernur, atau bupati/wali kota sesuai kewenangannya melakukan evaluasi paling lama 30 (tiga puluh) hari kerja terhadap dokumen persyaratan. Apabila hasil evaluasi dinyatakan telah memenuhi persyaratan sesuai peraturan perundang-undangan, maka Menteri, gubernur, atau bupati/wali kota sesuai kewenangannya menerbitkan izin operasi prasarana perkeretaapian umum. **Jangka waktu penerbitan adalah selama 14 (empat belas) hari kerja.**
+- **Jaringan jalur melintasi batas wilayah kabupaten/kota dalam satu provinsi:** sebelum gubernur menerbitkan Izin Operasi Prasarana Perkeretaapian Umum, gubernur harus mendapatkan persetujuan dari Menteri. Menteri melalui Direktur Jenderal melakukan evaluasi berdasarkan permohonan dari gubernur paling lama 14 (empat belas) hari kerja sejak dokumen permohonan diterima secara lengkap. Berdasarkan hasil evaluasi, dalam hal permohonan disetujui, Menteri menyampaikan persetujuan kepada gubernur untuk menetapkan izin operasi paling lama 14 (empat belas) hari kerja. Dalam hal permohonan ditolak, Menteri menyampaikan alasan penolakan kepada gubernur.
+- **Jaringan jalur dalam wilayah kabupaten/kota:** sebelum bupati/wali kota menerbitkan Izin Operasi Prasarana Perkeretaapian Umum, bupati/wali kota harus mendapatkan rekomendasi persetujuan dari gubernur. Setelah mendapatkan rekomendasi persetujuan dari gubernur, bupati/wali kota harus mendapatkan persetujuan dari Menteri. Menteri melalui Direktur Jenderal melakukan evaluasi berdasarkan permohonan dari bupati/wali kota paling lama 20 (dua puluh) hari kerja. Berdasarkan hasil evaluasi, dalam hal permohonan disetujui Menteri memberikan persetujuan kepada bupati/wali kota untuk menetapkan izin operasi. Dalam hal permohonan ditolak, Menteri menyampaikan alasan penolakan kepada bupati/wali kota.
+
+### 5.4 Ketentuan Kewajiban
+1. Mengoperasikan prasarana perkeretaapian;
+2. Menaati peraturan perundang-undangan dan ketentuan di bidang perkeretaapian dan pelestarian fungsi lingkungan hidup;
+3. Menaati peraturan perundang-undangan lain yang berkaitan dengan pengoperasian prasarana perkeretaapian;
+4. Bertanggung jawab atas pengoperasian prasarana perkeretaapian;
+5. Melaporkan kegiatan operasional prasarana perkeretaapian secara berkala setiap 1 (satu) tahun sekali kepada pemberi izin;
+6. Mendapatkan persetujuan menteri apabila melaksanakan pembangunan prasarana/fasilitas lain yang bersinggungan atau berpotongan dengan prasarana perkeretaapian.
+
+---
+
+## 6. Izin Operasi Sarana Perkeretaapian Umum
+
+**Halaman:** 500–502. **KBLI:** 49110 Angkutan Jalan Rel untuk Penumpang; 49120 Angkutan Jalan Rel untuk Barang; 49441 Angkutan Jalan Rel Perkotaan.
+
+### 6.1 Tujuan
+Izin Operasi Sarana Perkeretaapian Umum diterbitkan sebagai persyaratan bagi Badan Usaha yang telah mendapatkan perizinan berusaha penyelenggaraan sarana perkeretaapian umum untuk mengoperasikan sarana perkeretaapian umum.
+
+### 6.2 Persyaratan
+a. Memiliki studi kelayakan, paling sedikit memuat analisis mengenai: 1) sosial ekonomi masyarakat; 2) angkutan; 3) perkiraan biaya pengadaan sarana perkeretaapian; dan 4) kelayakan teknik, ekonomi, dan finansial;
+b. Memiliki paling sedikit 2 (dua) rangkaian Kereta Api dan menyediakan paling sedikit 1 (satu) rangkaian kereta api cadangan sesuai dengan Spesifikasi Teknis Sarana Perkeretaapian dan/atau beberapa rangkaian kereta api sesuai dengan kebutuhan lintas pelayanan yang akan dilayani;
+c. Sarana Perkeretaapian yang akan dioperasikan telah lulus Uji Pertama atau Uji Berkala yang dinyatakan dengan sertifikat uji;
+d. Tersedianya awak Sarana Perkeretaapian yang memiliki Sertifikat Kecakapan, serta tenaga perawatan, dan tenaga pemeriksa sarana perkeretaapian yang memiliki Sertifikat Keahlian;
+e. Menyusun sistem dan prosedur pengoperasian, pemeriksaan, dan perawatan Sarana Perkeretaapian, yang telah ditetapkan/disetujui oleh Direktur Jenderal Perkeretaapian;
+f. Menyediakan fasilitas perawatan Sarana Perkeretaapian;
+g. Lintas pelayanan telah ditetapkan oleh Menteri, Gubernur, atau Bupati/wali kota sesuai dengan kewenangannya;
+h. Membuat dan melaksanakan Sistem Manajemen Keselamatan Perkeretaapian.
+
+Standar dan Pedoman Penyusunan dan Penerapan Sistem Manajemen Keselamatan Perkeretaapian mengacu pada Peraturan Menteri Perhubungan mengenai Sistem Manajemen Keselamatan Perkeretaapian.
+
+### 6.3 Ketentuan Verifikasi dan Jangka Waktu
+1. Menteri, Gubernur, Bupati/wali kota sesuai kewenangannya melakukan evaluasi paling lama 30 (tiga puluh) hari kerja setelah permohonan diterima secara lengkap.
+2. Berdasarkan hasil evaluasi apabila dinyatakan telah memenuhi persyaratan maka Menteri, Gubernur, Bupati/wali kota sesuai kewenangannya menerbitkan izin operasi sarana perkeretaapian dan apabila tidak memenuhi persyaratan, permohonan dimaksud ditolak dan dikembalikan kepada Badan Usaha disertai alasan penolakan.
+
+### 6.4 Ketentuan Kewajiban
+1. Mematuhi peraturan perundang-undangan di bidang perkeretaapian beserta kewajibannya;
+2. Mengoperasikan sarana perkeretaapian yang telah dinyatakan laik operasi, yang dibuktikan dengan sertifikat uji;
+3. Menaati peraturan perundang-undangan di bidang pelestarian fungsi lingkungan hidup;
+4. Bertanggung jawab atas pengoperasian sarana perkeretaapian;
+5. Melakukan pemeriksaan dan perawatan sarana perkeretaapian sesuai dengan peraturan perundang-undangan di bidang perkeretaapian;
+6. Melaporkan kegiatan operasional secara berkala kepada Menteri Perhubungan melalui Direktur Jenderal Perkeretaapian;
+7. Jika menambah/mengurangi frekuensi perjalanan kereta api pada lintas pelayanan yang sama atau menambah pengoperasian kereta api pada lintas pelayanan yang berbeda, harus mendapat persetujuan dari Direktur Jenderal Perkeretaapian.
+
+---
+
+## 7. Pengalihan Izin Operasi Perkeretaapian Khusus
+
+**Halaman:** 503–505. **KBLI:** 49442 Angkutan Jalan Rel Wisata; 49450 Angkutan Jalan Rel Lainnya.
+
+### 7.1 Tujuan
+Izin Pengalihan Izin Operasi Perkeretaapian Khusus diberikan apabila Badan Usaha Penyelenggara Perkeretaapian Khusus ingin mengalihkan tanggung jawab dan kegiatan penyelenggaraan perkeretaapian khusus kepada Badan Usaha lain.
+
+### 7.2 Persyaratan
+1. Bukti pengalihan kepemilikan perusahaan;
+2. Sistem dan prosedur pengoperasian, pemeriksaan, dan perawatan prasarana dan sarana;
+3. Data lengkap prasarana yang akan dialihkan disertai dengan sertifikat uji kelaikan;
+4. Data sarana yang akan dialihkan disertai dengan sertifikat uji kelaikan;
+5. Data petugas pengoperasian prasarana perkeretaapian, awak sarana perkeretaapian, tenaga perawat prasarana dan sarana perkeretaapian, tenaga pemeriksa prasarana dan sarana perkeretaapian yang dilengkapi dengan sertifikat kecakapan/keahlian di perusahaan yang akan mengalihkan izin operasi;
+6. Tersedianya petugas pengoperasian prasarana perkeretaapian, awak sarana perkeretaapian, tenaga perawat prasarana dan sarana perkeretaapian, tenaga pemeriksa prasarana dan sarana perkeretaapian yang dilengkapi dengan sertifikat kecakapan/keahlian di perusahaan yang akan menerima pengalihan izin operasi.
+
+### 7.3 Ketentuan Verifikasi dan Jangka Waktu
+- Menteri melalui Direktur Jenderal Perkeretaapian sesuai kewenangannya melakukan evaluasi paling lama 30 (tiga puluh) hari kerja terhadap dokumen persyaratan. Apabila hasil evaluasi dinyatakan telah memenuhi persyaratan sesuai peraturan perundang-undangan, maka Menteri, gubernur, atau bupati/wali kota sesuai kewenangannya memberikan surat keputusan pengalihan izin operasi.
+- **Jaringan jalur melintasi batas wilayah kabupaten/kota dalam satu provinsi:** sebelum gubernur memberikan pengalihan izin operasi, gubernur harus mendapatkan persetujuan dari Menteri. Menteri melalui Direktur Jenderal melakukan evaluasi berdasarkan permohonan dari gubernur paling lama 20 (dua puluh) hari kerja sejak dokumen permohonan diterima secara lengkap. Berdasarkan hasil evaluasi, Menteri memberikan persetujuan kepada gubernur untuk menetapkan pengalihan izin operasi.
+- **Jaringan jalur dalam wilayah kabupaten/kota:** sebelum bupati/wali kota memberikan pengalihan izin operasi, bupati/wali kota harus mendapatkan rekomendasi persetujuan dari gubernur. Setelah mendapatkan rekomendasi persetujuan dari gubernur, bupati/wali kota harus mendapatkan persetujuan dari Menteri. Menteri melalui Direktur Jenderal melakukan evaluasi berdasarkan permohonan dari bupati/wali kota paling lama 20 (dua puluh) hari kerja. Berdasarkan hasil evaluasi, Menteri memberikan persetujuan kepada bupati/wali kota untuk memberikan pengalihan izin operasi.
+
+### 7.4 Ketentuan Kewajiban
+1. Menaati peraturan perundang-undangan di bidang perkeretaapian;
+2. Menaati peraturan perundang-undangan di bidang pelestarian fungsi lingkungan hidup;
+3. Bertanggung jawab atas pengoperasian perkeretaapian khusus;
+4. Melaporkan kegiatan operasional perkeretaapian khusus secara berkala kepada pemberi izin.
+
+---
+
+## 8. Persetujuan Pembangunan Fasilitas Perawatan Sarana Perkeretaapian
+
+**Halaman:** 506–508. **KBLI:** 49110 Angkutan Jalan Rel untuk Penumpang; 49120 untuk Barang; 49441 Perkotaan; 49442 Wisata; 49450 Lainnya.
+
+### 8.1 Tujuan
+Persetujuan Pembangunan Fasilitas Perawatan Sarana Perkeretaapian (Depo/Balai Yasa) diberikan kepada Badan Usaha Penyelenggara Sarana Perkeretaapian atau Badan Usaha Perawatan Sarana Perkeretaapian yang akan melakukan kegiatan perawatan Sarana Perkeretaapian.
+
+### 8.2 Persyaratan
+1. Spesifikasi teknis jalur kereta api untuk perawatan, bangunan utama untuk perawatan, bangunan peralatan bantu perawatan sarana perkeretaapian yang telah disetujui oleh Direktur Jenderal Perkeretaapian;
+2. Memiliki kerjasama dengan penyelenggara prasarana perkeretaapian umum yang jalur kereta apinya akan disambungkan;
+3. Analisis mengenai dampak lingkungan hidup atau UKL dan UPL;
+4. Peta lokasi pembangunan fasilitas perawatan sarana perkeretaapian;
+5. Memenuhi ketentuan mendirikan bangunan dari instansi yang berwenang.
+
+### 8.3 Ketentuan Verifikasi dan Jangka Waktu
+Direktur Jenderal Perkeretaapian bersama unit kerja terkait melakukan evaluasi paling lama 30 (tiga puluh) hari kerja setelah permohonan diterima secara lengkap.
+
+### 8.4 Ketentuan Kewajiban
+1. Menaati peraturan perundang-undangan yang berlaku dan ketentuan di bidang perkeretaapian;
+2. Melaksanakan pembangunan fasilitas perawatan sarana perkeretaapian;
+3. Menaati peraturan perundang-undangan di bidang pelestarian fungsi lingkungan hidup;
+4. Bertanggung jawab atas pembangunan tempat perawatan sarana perkeretaapian;
+5. Melaporkan kegiatan pembangunan fasilitas perawatan sarana perkeretaapian secara berkala setiap tahun kepada Direktur Jenderal Perkeretaapian.
+
+---
+
+## 9. Persetujuan Pengoperasian Fasilitas Perawatan Sarana Perkeretaapian
+
+**Halaman:** 509–510. **KBLI:** 49110 Angkutan Jalan Rel untuk Penumpang; 49120 untuk Barang; 49441 Perkotaan; 49442 Wisata; 49450 Lainnya.
+
+### 9.1 Tujuan
+Persetujuan Pengoperasian Fasilitas Perawatan Sarana Perkeretaapian (Depo/Balai Yasa) diberikan kepada Badan Usaha Penyelenggara Sarana Perkeretaapian atau Badan Usaha Perawatan Sarana Perkeretaapian sebagai persyaratan untuk mengoperasikan Fasilitas Perawatan Sarana Perkeretaapian (Depo/Balai Yasa).
+
+### 9.2 Persyaratan
+1. Sertifikat uji jalur untuk perawatan;
+2. Peralatan perawatan sesuai dengan standar dan telah dikalibrasi;
+3. Tenaga perawatan yang dibuktikan dengan sertifikat keahlian;
+4. Memiliki sistem dan prosedur perawatan.
+
+### 9.3 Ketentuan Verifikasi dan Jangka Waktu
+Direktur Jenderal Perkeretaapian bersama unit kerja terkait melakukan evaluasi paling lama 30 (tiga puluh) hari kerja setelah permohonan diterima secara lengkap.
+
+### 9.4 Ketentuan Kewajiban
+1. Melaksanakan perawatan sarana perkeretaapian sesuai dengan ketentuan yang berlaku;
+2. Menaati peraturan perundang-undangan di bidang perkeretaapian;
+3. Menaati peraturan perundang-undangan di bidang pelestarian fungsi lingkungan hidup;
+4. Bertanggung jawab atas perawatan sarana perkeretaapian;
+5. Melaporkan kegiatan operasional perawatan sarana perkeretaapian secara berkala setiap tahun kepada Direktur Jenderal Perkeretaapian.
+
+---
+
+## 10. Persetujuan Pengoperasian Peralatan Khusus
+
+**Halaman:** 511–512. **KBLI:** 49110 Angkutan Jalan Rel untuk Penumpang; 49120 untuk Barang; 49441 Perkotaan; 49442 Wisata; 49450 Lainnya.
+
+### 10.1 Tujuan
+Persetujuan Pengoperasian Peralatan Khusus diberikan kepada Badan Usaha Penyelenggara Sarana Perkeretaapian, Pengelola Peralatan Khusus, atau Penyelenggara Prasarana Perkeretaapian dalam rangka menunjang kegiatan perawatan dan pemeriksaan jalur Kereta Api.
+
+### 10.2 Persyaratan
+1. Spesifikasi teknis peralatan khusus yang akan dioperasikan harus sesuai dengan standar spesifikasi teknis peralatan khusus yang ditetapkan oleh Menteri dan telah mendapat persetujuan Direktur Jenderal Perkeretaapian;
+2. Memiliki perjanjian kerjasama dengan penyelenggara prasarana perkeretaapian umum;
+3. Peralatan khusus yang akan dioperasikan telah lulus uji pertama atau uji berkala yang dinyatakan dengan sertifikat uji;
+4. Tersedianya awak sarana perkeretaapian, tenaga perawatan, dan tenaga pemeriksa sarana perkeretaapian yang memiliki sertifikat kecakapan;
+5. Memiliki sistem dan prosedur pengoperasian, pemeriksaan, dan perawatan peralatan khusus;
+6. Menguasai fasilitas perawatan peralatan khusus.
+
+### 10.3 Ketentuan Verifikasi dan Jangka Waktu
+Direktur Jenderal Perkeretaapian bersama unit kerja terkait melakukan evaluasi paling lama 30 (tiga puluh) hari kerja setelah permohonan diterima secara lengkap.
+
+### 10.4 Ketentuan Kewajiban
+1. Mengoperasikan peralatan khusus sesuai dengan ketentuan peraturan perundang-undangan yang berlaku;
+2. Melaksanakan perawatan peralatan khusus sesuai dengan ketentuan yang berlaku;
+3. Menaati peraturan perundang-undangan di bidang perkeretaapian;
+4. Melaporkan kegiatan operasional peralatan khusus setiap 6 (enam) bulan kepada Direktur Jenderal Perkeretaapian.

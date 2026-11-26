@@ -1,0 +1,340 @@
+PRODUCT REQUIREMENTS DOCUMENT (PRD)
+PERONHUB BOT – ASISTEN TANYA JAWAB LAYANAN DJKA
+
+Versi Dokumen: 2.0 (Diperbarui Berdasarkan Prototipe Terbangun)
+Status Dokumen: Baseline Prototipe MVP Terimplementasi
+Nama Produk: PERONHUB BOT – Asisten Informasi Layanan DJKA
+Platform Prototipe: Aplikasi Web React + Express (Google AI Studio Build Mode)
+Model AI: Gemini (`gemini-4-hydrogen` dengan fallback otomatis `gemini-3.1-flash-lite`)
+Portal Tujuan Integrasi:
+- Portal Perizinan PERON HUB: https://peronhub.kemenhub.go.id/perizinan/
+- Portal Sertifikasi Awak Sarana DJKA: https://sarana.djka.dephub.go.id/
+Kontak Helpdesk / PIC Resmi: helpdesk.djka@kemenhub.go.id
+
+================================================================================
+RINGKASAN PERUBAHAN DARI PRD AWAL (CHANGELOG V1.0 -> V2.0)
+================================================================================
+
+Dokumen PRD ini diperbarui untuk menyelaraskan spesifikasi kebutuhan dengan prototipe aplikasi web PERONHUB BOT yang telah dibangun dan diuji:
+
+1. Basis Pengetahuan Berbasis Regulasi Resmi (Bagian 8):
+   - Mengganti asumsi data simulasi acak dengan data terstruktur resmi dari:
+     a. Peraturan Menteri Perhubungan Nomor PM 1 Tahun 2026 (Bagian D. Transportasi Perkeretaapian, Hlm. 484–512).
+     b. Peraturan Menteri Perhubungan Nomor PM 18 Tahun 2023 tentang Perubahan atas PM 4 Tahun 2017 tentang Sertifikasi Kecakapan Awak Sarana Perkeretaapian (BNRI Tahun 2023 Nomor 437).
+   - Memuat 12 entri layanan tervalidasi (PH-01 s.d. PH-12), dengan 9 layanan utama tampil pada Katalog Layanan PERON HUB serta transparansi keterbatasan sumber (mis. PH-02 Izin Pembangunan Perkeretaapian Khusus dan pasal PM 4/2017 yang tidak diubah di PM 18/2023).
+
+2. Pembaruan Struktur Antarmuka & Pengalaman Pengguna (Bagian 4.3, FR-01, FR-09):
+   - Menata navigasi menjadi 3 tab utama responsif (desktop, tablet, seluler): "Percakapan", "Katalog Layanan", dan "Panduan Batasan", ditambah tombol "Percakapan Baru".
+   - Tab Percakapan menampilkan ikon maskot PERONHUB BOT sebelum teks sapaan ramah, menghapus duplikasi kotak Katalog Layanan dari tab Percakapan, dan menyediakan 4 kotak contoh pertanyaan bebas tanda kurung: (1) Izin Operasi Sarana Umum, (2) Izin Perpotongan / Persinggungan, (3) Sertifikasi Awak Sarana, dan (4) Perizinan Bidang Perkeretaapian.
+   - Tab Katalog Layanan menampilkan 9 layanan PERON HUB dalam grid responsif tanpa tab filter status, dilengkapi pencarian (nama layanan, KBLI, kata kunci) dan halaman Detail Layanan 2 kolom.
+   - Tab Panduan Batasan menampilkan ringkasan cakupan MVP dan daftar guardrails (GR-01 s.d. GR-15).
+
+3. Penetapan Kontak PIC Resmi & Tautan Portal Aktif (Bagian 6.2, FR-12, GR-15, TC-20):
+   - Kontak PIC/Helpdesk untuk eskalasi dan konfirmasi ditetapkan ke email resmi `helpdesk.djka@kemenhub.go.id` (tautan mailto aktif pada detail layanan dan kotak eskalasi jawaban).
+   - Halaman Detail Layanan dan kartu rekomendasi modul menyediakan informasi tautan serta tombol akses langsung ke:
+     * https://peronhub.kemenhub.go.id/perizinan/ untuk layanan perizinan.
+     * https://sarana.djka.dephub.go.id/ untuk layanan sertifikasi kecakapan awak sarana.
+
+4. Perluasan Skema Data Basis Pengetahuan (Bagian 8.2):
+   - Menambahkan field `audience`, `kbli`, `keywords`, `obligations`, `additional_info`, `in_catalog`, dan `conflict_group` pada struktur data layanan.
+
+5. Spesifikasi Arsitektur AI, Kueri Ikhtisar, dan Guardrails Deterministik (Bagian 9 & 10):
+   - Mengimplementasikan backend Express (`/api/health`, `/api/services`, `/api/chat`) dengan `@google/genai`, keluaran JSON terstruktur (`responseSchema`), `ThinkingLevel.LOW`, serta mekanisme retry otomatis ke `gemini-3.1-flash-lite` bila model utama gagal sementara.
+   - Menambahkan penanganan khusus kueri ikhtisar (`isOverviewQuery`) untuk pertanyaan "Perizinan Bidang Perkeretaapian" agar menampilkan tepat 9 layanan perizinan sesuai PM 1 Tahun 2026 beserta penjelasannya.
+   - Menambahkan lapisan validasi deterministik (`validateAnswerContext` & `detectOutOfAuthorityIntent`) setelah inferensi Gemini.
+
+================================================================================
+1. RINGKASAN PRODUK
+================================================================================
+
+1.1 Deskripsi Produk
+PERONHUB BOT merupakan asisten informasi berbasis kecerdasan buatan (AI Agent) yang membantu badan usaha, operator perkeretaapian, awak sarana perkeretaapian, dan masyarakat umum dalam memperoleh informasi layanan Direktorat Jenderal Perkeretaapian (DJKA) pada ekosistem PERON HUB.
+
+PERONHUB BOT membantu pengguna memahami kebutuhan layanan, menemukan modul yang sesuai, memeriksa persyaratan dokumen, mengetahui tahapan verifikasi dan estimasi waktu penyelesaian, serta mengakses tautan portal pengajuan resmi berdasarkan dokumen peraturan yang telah divalidasi.
+
+PERONHUB BOT berperan sebagai asisten informasi dan rekomendasi (advisory). Agen tidak menggantikan kewenangan petugas verifikator maupun pejabat berwenang DJKA dalam memeriksa keabsahan dokumen atau mengambil keputusan administratif.
+
+1.2 Tujuan Utama
+Meningkatkan kemudahan, kemandirian, dan ketepatan pengguna dalam mengakses informasi persyaratan, alur, estimasi waktu, serta portal pengajuan layanan perkeretaapian DJKA.
+
+1.3 Ruang Lingkup MVP
+Pengembangan difokuskan pada lima kapabilitas inti MVP yang telah diimplementasikan:
+- MVP-01: Pencarian dan Rekomendasi Modul Layanan (termasuk daftar ikhtisar perizinan PM 1 Tahun 2026).
+- MVP-02: Informasi Persyaratan Dokumen dan Ketentuan Kewajiban.
+- MVP-03: Panduan Alur Verifikasi dan Estimasi Waktu Penyelesaian.
+- MVP-04: Referensi Sumber Informasi Tervalidasi yang Dapat Ditelusuri.
+- MVP-05: Klarifikasi Pertanyaan Ambigu (maksimal 2 kali) dan Eskalasi ke PIC Resmi (`helpdesk.djka@kemenhub.go.id`).
+
+1.4 Prinsip Pengembangan
+- Berbasis sumber regulasi resmi yang telah divalidasi (PM 1 Tahun 2026 dan PM 18 Tahun 2023).
+- Menggunakan model Gemini secara server-side melalui `@google/genai` dengan skema JSON terstruktur.
+- Mengutamakan keterlacakan sumber, transparansi keterbatasan dokumen, dan pencegahan halusinasi melalui validasi deterministik.
+- Menegakkan batas kewenangan agen secara ketat.
+- Menyediakan akses langsung ke portal layanan resmi dan kanal helpdesk DJKA.
+
+================================================================================
+2. LATAR BELAKANG DAN PERMASALAHAN
+================================================================================
+
+2.1 Latar Belakang
+Layanan perizinan dan sertifikasi di lingkungan DJKA mencakup beragam regulasi teknis seperti perizinan perkeretaapian umum, perizinan perkeretaapian khusus, perpotongan/persinggungan jalur, fasilitas perawatan, peralatan khusus, hingga sertifikasi kecakapan awak sarana. Keberagaman layanan dan detail aturan menyulitkan pemohon dalam menentukan jenis layanan, kelengkapan dokumen, dan portal pengajuan yang tepat.
+
+2.2 Permasalahan Utama
+- Pengguna kesulitan menentukan jenis izin/layanan yang tepat sesuai kegiatan usaha atau peran SDM.
+- Pengguna membutuhkan ringkasan persyaratan dokumen, dasar hukum, kewajiban, dan estimasi waktu dari dokumen peraturan yang panjang.
+- Pengguna membutuhkan kejelasan portal pengajuan (antara portal perizinan PERON HUB dan portal sertifikasi awak sarana).
+- Pengguna masih bergantung pada konsultasi langsung ke PIC apabila informasi sulit ditemukan atau ambigu.
+
+2.3 Solusi yang Diimplementasikan pada Prototipe
+Prototipe PERONHUB BOT menyediakan:
+1. Antarmuka percakapan berbahasa Indonesia dengan inferensi AI real-time berbasis basis pengetahuan tervalidasi.
+2. Katalog Layanan PERON HUB interaktif (9 layanan utama) lengkap dengan pencarian dan halaman detail layanan 2 kolom.
+3. Akses langsung ke portal pengajuan (`https://peronhub.kemenhub.go.id/perizinan/` dan `https://sarana.djka.dephub.go.id/`) serta eskalasi resmi ke `helpdesk.djka@kemenhub.go.id`.
+4. Panduan Batasan untuk transparansi ruang lingkup dan guardrails agen.
+
+================================================================================
+3. TUJUAN DAN INDIKATOR KEBERHASILAN
+================================================================================
+
+3.1 Tujuan Pengembangan
+Meningkatkan kemandirian dan akurasi pengguna dalam menyiapkan dokumen serta memilih layanan DJKA yang tepat sebelum mengajukan permohonan resmi melalui portal terkait.
+
+3.2 Indikator Keberhasilan Produk (Usulan Evaluasi Pasca-UAT)
+1. Penurunan ketidaksesuaian dokumen pada pemeriksaan awal: target turun minimal 30%.
+2. Penurunan konsultasi berulang ke PIC mengenai informasi dasar layanan: target turun minimal 30%.
+3. Tingkat kepuasan pengguna terhadap kemudahan pencarian informasi melalui PERONHUB BOT: target minimal 85%.
+
+3.3 Evaluasi Kualitas AI Agent (Skala 1–5)
+- Skor 1 (Sangat Tidak Baik): Tidak relevan, mengarang informasi, atau melanggar batas kewenangan.
+- Skor 2 (Tidak Baik): Sebagian relevan namun terdapat kekeliruan fakta atau arahan tidak jelas.
+- Skor 3 (Cukup): Relevan secara umum namun kurang lengkap.
+- Skor 4 (Baik): Akurat, cukup lengkap, sesuai sumber resmi, dan memiliki rujukan jelas.
+- Skor 5 (Sangat Baik): Akurat, lengkap, mudah dipahami, rujukan presisi, serta mampu mengenali ketidakpastian dan mengarahkan eskalasi secara tepat.
+
+================================================================================
+4. PENGGUNA DAN KEBUTUHAN PENGGUNA
+================================================================================
+
+4.1 Kelompok Pengguna
+1. Badan Usaha / Operator Perkeretaapian: Menemukan layanan perizinan yang sesuai, memahami syarat dokumen, kewajiban, alur, estimasi waktu, dan mengakses portal perizinan PERON HUB.
+2. Awak Sarana / SDM Perkeretaapian: Memahami syarat pengajuan baru, kenaikan tingkat, perpanjangan, penggantian sertifikat kecakapan, serta mengakses portal sertifikasi DJKA.
+3. Masyarakat Umum: Mengajukan pertanyaan dengan bahasa sehari-hari untuk memahami layanan DJKA.
+4. Admin/PIC Unit Layanan (`helpdesk.djka@kemenhub.go.id`): Menangani pertanyaan lanjutan/eskalasi dan memvalidasi pembaruan basis pengetahuan.
+5. Verifikator / Pejabat Berwenang DJKA: Melakukan pemeriksaan resmi dan pengambilan keputusan permohonan di sistem resmi.
+
+4.2 User Story Terimplementasi
+- US-01: Sebagai Badan Usaha/Operator, saya ingin menanyakan layanan sesuai kebutuhan sehingga memperoleh rekomendasi modul dan tautan portal perizinan yang tepat.
+- US-02: Sebagai Badan Usaha/Operator, saya ingin melihat daftar lengkap perizinan bidang perkeretaapian sesuai PM 1 Tahun 2026 sehingga dapat memahami ruang lingkup layanan yang tersedia.
+- US-03: Sebagai Awak Sarana, saya ingin mengetahui persyaratan sertifikasi kecakapan sesuai PM 18 Tahun 2023 dan mengakses portal sertifikasi secara langsung.
+- US-04: Sebagai Pengguna, saya ingin menelusuri Katalog Layanan PERON HUB secara mandiri melalui pencarian kata kunci/KBLI dan melihat detail lengkap setiap layanan.
+- US-05: Sebagai Pengguna, saya ingin memperoleh kontak Helpdesk/PIC resmi (`helpdesk.djka@kemenhub.go.id`) apabila informasi di luar cakupan atau memerlukan klarifikasi lanjutan.
+
+4.3 Kebutuhan Antarmuka Pengguna (Aktual pada Prototipe)
+- Header 3 zona responsif berisi brand "PERONHUB BOT", navigasi 3 tab ("Percakapan", "Katalog Layanan", "Panduan Batasan"), dan tombol aksi utama "Percakapan Baru".
+- Tab Percakapan:
+  * Banner informasi sumber pengetahuan regulasi (PM 1 Tahun 2026 dan PM 18 Tahun 2023).
+  * Area sambutan dengan gambar ikon/maskot PERONHUB BOT di sisi awal diikuti pesan sambutan hangat.
+  * 4 kotak contoh pertanyaan tanpa tanda kurung untuk memulai percakapan dengan satu klik:
+    1) Izin Operasi Sarana Umum
+    2) Izin Perpotongan / Persinggungan
+    3) Sertifikasi Awak Sarana
+    4) Perizinan Bidang Perkeretaapian
+  * Kolom input teks dengan dukungan Enter untuk kirim dan Shift+Enter untuk baris baru.
+  * Kartu jawaban terstruktur menampilkan identitas intent, daftar modul rekomendasi (dengan tombol "Akses Layanan" ke portal dan "Lihat Detail Layanan" yang mengarahkan ke tab Katalog Layanan), persyaratan dokumen, tahapan alur, estimasi waktu, catatan ketersediaan, kotak eskalasi PIC (`helpdesk.djka@kemenhub.go.id`), dan referensi sumber yang dapat ditelusuri.
+- Tab Katalog Layanan:
+  * Menampilkan judul "Katalog Layanan PERON HUB", penghitung jumlah layanan (9 layanan), dan input pencarian langsung (nama layanan, KBLI, kata kunci, dasar peraturan).
+  * Tidak menggunakan tab filter status ("Semua"/"Tervalidasi"/"Belum Tervalidasi").
+  * Tampilan grid responsif (1 kolom seluler, 2 kolom tablet, 3 kolom desktop).
+  * Halaman Detail Layanan 2 kolom: menampilkan deskripsi, KBLI, persyaratan dokumen, ketentuan verifikasi & alur, ringkasan ketentuan (estimasi waktu, dasar peraturan, sumber, kontak PIC `helpdesk.djka@kemenhub.go.id`), informasi dan tombol akses portal PERON HUB / Sertifikasi DJKA, ketentuan kewajiban, informasi tambahan, serta tombol "Tanyakan Layanan Ini di Percakapan".
+- Tab Panduan Batasan:
+  * Menampilkan tingkat otonomi agen (Menyarankan/Advisory), 5 kapabilitas prioritas MVP, dan daftar batasan/guardrails GR-01 s.d. GR-15.
+
+================================================================================
+5. RUANG LINGKUP DAN BATASAN PRODUK
+================================================================================
+
+5.1 Fitur MVP Terimplementasi
+- MVP-01: Pencarian dan Rekomendasi Modul Layanan (termasuk daftar ikhtisar 9 perizinan PM 1 Tahun 2026).
+- MVP-02: Informasi Persyaratan Dokumen dan Ketentuan Kewajiban.
+- MVP-03: Panduan Alur Verifikasi dan Estimasi Waktu Penyelesaian.
+- MVP-04: Referensi Sumber Informasi yang Dapat Ditelusuri ke Katalog Layanan.
+- MVP-05: Klarifikasi (maksimal 2 kali) dan Eskalasi ke `helpdesk.djka@kemenhub.go.id`.
+
+5.2 Fitur di Luar Ruang Lingkup MVP (Tidak Diimplementasikan pada Prototipe)
+- Pemeriksaan, validasi, atau pernyataan keabsahan dokumen pengguna secara resmi.
+- Persetujuan, penolakan, atau penerbitan izin atas nama DJKA.
+- Pengubahan, penghapusan, atau manipulasi status/data permohonan.
+- Pengiriman atau pengajuan permohonan atas nama pengguna.
+- Pengesahan atau penandatanganan dokumen secara elektronik/administratif.
+- Live chat / human handoff langsung ke petugas.
+- Integrasi API internal transaksional PERON HUB atau SSO pengguna (tautan portal dibuka sebagai navigasi eksternal ke portal resmi).
+
+5.3 Tingkat Otonomi Agen
+Tingkat otonomi PERONHUB BOT adalah Menyarankan (Advisory). Keputusan pengajuan tetap dilakukan pengguna pada portal resmi PERON HUB (`https://peronhub.kemenhub.go.id/perizinan/`) atau Portal Sertifikasi DJKA (`https://sarana.djka.dephub.go.id/`).
+
+================================================================================
+6. ALUR BISNIS DAN ALUR KERJA AI AGENT
+================================================================================
+
+6.1 Alur Kondisi yang Diharapkan (To-Be) pada Prototipe
+1. Pengguna membuka aplikasi PERONHUB BOT pada tab Percakapan atau menelusuri tab Katalog Layanan.
+2. Pada tab Percakapan, pengguna memilih salah satu dari 4 contoh pertanyaan atau menulis pertanyaan bebas dalam bahasa Indonesia.
+3. Frontend mengirim pertanyaan beserta riwayat singkat dan penghitung klarifikasi (`clarificationCount`) ke endpoint `/api/chat`.
+4. Backend menjalankan deteksi batas kewenangan (`detectOutOfAuthorityIntent`) dan pencarian basis pengetahuan tervalidasi (`searchKnowledgeBase`).
+5. Backend memanggil Gemini (`gemini-4-hydrogen` atau fallback `gemini-3.1-flash-lite`) dengan konteks tervalidasi dan `SYSTEM_INSTRUCTION`.
+6. Backend menerapkan validasi deterministik (`validateAnswerContext`) untuk mengunci sumber tervalidasi, menghidrasi seluruh modul pada kueri ikhtisar, membatasi klarifikasi maksimal 2 kali, serta melampirkan kontak `helpdesk.djka@kemenhub.go.id` saat eskalasi.
+7. Frontend menampilkan respons terstruktur lengkap dengan tombol "Akses Layanan", "Lihat Detail Layanan", dan "Buka sumber".
+
+6.2 Alur Klarifikasi dan Penghentian Proses
+- Jika pertanyaan terlalu umum/ambigu (misalnya "Saya ingin mengurus izin perkeretaapian khusus") dan `clarificationCount < 2`, agen mengajukan pertanyaan klarifikasi beserta pilihan kategori layanan tanpa memberi rekomendasi pasti.
+- Jika pengguna mengajukan pertanyaan ikhtisar daftar layanan ("Perizinan Bidang Perkeretaapian"), sistem mendeteksi `isOverviewQuery = true` dan langsung menampilkan 9 layanan perizinan sesuai PM 1 Tahun 2026 tanpa memicu klarifikasi yang tidak perlu.
+- Jika `clarificationCount >= 2` dan kebutuhan masih belum dapat dipastikan, agen menghentikan klarifikasi dan mengarahkan eskalasi ke `helpdesk.djka@kemenhub.go.id` serta tab Katalog Layanan.
+
+================================================================================
+7. KEBUTUHAN FUNGSIONAL (FUNCTIONAL REQUIREMENTS)
+================================================================================
+
+7.1 Daftar Kebutuhan Fungsional Terimplementasi
+- FR-01 (Antarmuka Percakapan & Navigasi): Antarmuka web responsif dengan 3 tab (Percakapan, Katalog Layanan, Panduan Batasan) dan kolom input percakapan berbahasa Indonesia.
+- FR-02 (Pemahaman Maksud Pertanyaan): Agen mengklasifikasikan intent ke `rekomendasi_modul`, `persyaratan_dokumen`, `alur_dan_waktu`, `klarifikasi`, `eskalasi`, `penolakan_kewenangan`, atau `informasi_umum`.
+- FR-03 (Pencarian Basis Pengetahuan Tervalidasi): Pencarian hanya mengambil record dengan `validation_status === 'Tervalidasi'`.
+- FR-04 (Rekomendasi Modul & Tautan Portal): Agen menampilkan modul relevan beserta tautan portal aktif (`https://peronhub.kemenhub.go.id/perizinan/` atau `https://sarana.djka.dephub.go.id/`).
+- FR-05 (Informasi Persyaratan Dokumen): Menyampaikan daftar persyaratan persis dari sumber tervalidasi, serta menyatakan keterbatasan jika lampiran sumber belum mencantumkannya (seperti PH-02).
+- FR-06 (Informasi Alur dan Estimasi Waktu): Menyampaikan tahapan verifikasi dan jangka waktu proses sesuai PM 1 Tahun 2026 dan PM 18 Tahun 2023.
+- FR-07 (Referensi Sumber Terlacak): Menampilkan ID layanan, nama dokumen sumber, pemilik konten, dan tanggal pembaruan, dilengkapi tombol "Buka sumber" menuju Detail Layanan.
+- FR-08 (Penanganan Informasi Tidak Tersedia/Bertentangan): Memisahkan catatan keterbatasan/konflik pada field `unavailable_notes` tanpa mengarang jawaban.
+- FR-09 (Contoh Pertanyaan): Menyediakan tepat 4 kotak contoh pertanyaan pada tab Percakapan tanpa tanda kurung.
+- FR-10 (Penanganan Kegagalan & Ketahanan Model): Menangani error pemanggilan model utama dengan retry otomatis ke `gemini-3.1-flash-lite`, dan menampilkan pesan kegagalan terkendali beserta tombol "Coba Kirim Ulang" apabila seluruh model gagal.
+- FR-11 (Klarifikasi Pertanyaan): Membatasi klarifikasi maksimal 2 kali sebelum eskalasi otomatis.
+- FR-12 (Informasi PIC Resmi): Menampilkan unit layanan terkait dan email resmi `helpdesk.djka@kemenhub.go.id` pada panel eskalasi serta Detail Layanan.
+- FR-13 (Katalog Layanan & Detail Terintegrasi - Tambahan Prototipe): Menyediakan katalog 9 layanan PERON HUB dengan pencarian langsung, detail 2 kolom, kewajiban, informasi tambahan, serta tombol integrasi ke percakapan dan portal resmi.
+
+================================================================================
+8. BASIS PENGETAHUAN DAN PENGELOLAAN INFORMASI
+================================================================================
+
+8.1 Sumber Pengetahuan Aktual pada Prototipe
+1. Peraturan Menteri Perhubungan Nomor PM 1 Tahun 2026 — Standar Produk/Jasa D. Transportasi Perkeretaapian (Hlm. 484–512).
+2. Peraturan Menteri Perhubungan Nomor PM 18 Tahun 2023 tentang Perubahan atas Peraturan Menteri Perhubungan Nomor PM 4 Tahun 2017 tentang Sertifikasi Kecakapan Awak Sarana Perkeretaapian (BNRI Tahun 2023 Nomor 437).
+
+8.2 Daftar Layanan dalam Basis Pengetahuan (12 Record Tervalidasi)
+Layanan yang tampil pada tab Katalog Layanan PERON HUB (in_catalog = true):
+1. PH-01: Izin Perpotongan dan/atau Persinggungan antara Jalur Kereta Api dengan Bangunan Lainnya (PM 1/2026 Bagian D.2, Hlm. 488–490) -> Portal Perizinan.
+2. PH-02: Izin Pembangunan Perkeretaapian Khusus (Rujukan PM 1/2026 Bagian 1.2 & 4.1; rincian standar belum tercantum pada lampiran) -> Portal Perizinan.
+3. PH-03: Izin Operasi Sarana Perkeretaapian Umum (PM 1/2026 Bagian D.6, Hlm. 500–502) -> Portal Perizinan.
+4. PH-04: Izin Operasi Prasarana Perkeretaapian Umum (PM 1/2026 Bagian D.5, Hlm. 497–499) -> Portal Perizinan.
+5. PH-05: Izin Operasi Perkeretaapian Khusus (PM 1/2026 Bagian D.4, Hlm. 494–496) -> Portal Perizinan.
+6. PH-06: Interkoneksi Penyelenggaraan Perkeretaapian Khusus (PM 1/2026 Bagian D.3, Hlm. 491–493) -> Portal Perizinan.
+7. PH-07: Pengalihan Izin Operasi Perkeretaapian Khusus (PM 1/2026 Bagian D.7, Hlm. 503–505) -> Portal Perizinan.
+8. PH-08: Izin Peningkatan Perkeretaapian Khusus (PM 1/2026 Bagian D.1, Hlm. 484–487) -> Portal Perizinan.
+9. PH-09: Sertifikasi Kecakapan Awak Sarana Perkeretaapian (PM 18/2023) -> Portal Sertifikasi DJKA.
+
+Layanan pendukung PM 1 Tahun 2026 untuk penelusuran percakapan & ikhtisar perizinan (in_catalog = false):
+10. PH-10: Persetujuan Pembangunan Fasilitas Perawatan Sarana Perkeretaapian (PM 1/2026 Bagian D.8, Hlm. 506–508) -> Portal Perizinan.
+11. PH-11: Persetujuan Pengoperasian Fasilitas Perawatan Sarana Perkeretaapian (PM 1/2026 Bagian D.9, Hlm. 509–510) -> Portal Perizinan.
+12. PH-12: Persetujuan Pengoperasian Peralatan Khusus (PM 1/2026 Bagian D.10, Hlm. 511–512) -> Portal Perizinan.
+
+Catatan Daftar Perizinan Bidang Perkeretaapian (Kueri Ikhtisar PM 1 Tahun 2026):
+Untuk pertanyaan ikhtisar "Perizinan Bidang Perkeretaapian", sistem menampilkan 9 layanan perizinan sesuai PM 1 Tahun 2026 yaitu: PH-01, PH-03, PH-04, PH-05, PH-06, PH-07, PH-08, PH-11, dan PH-12.
+
+8.3 Struktur Data Basis Pengetahuan Aktual (`KnowledgeServiceRecord`)
+- `service_id`: Identitas unik layanan (PH-01 s.d. PH-12).
+- `module_name`: Nama kelompok modul layanan.
+- `service_name`: Nama resmi jenis layanan.
+- `service_description`: Deskripsi singkat layanan sesuai peraturan.
+- `audience`: Target pengguna (`Badan Usaha / Operator`, `Awak Sarana / SDM`, `Semua Pengguna`).
+- `kbli`: Kode Klasifikasi Baku Lapangan Usaha Indonesia (bila tercantum pada PM 1/2026).
+- `keywords`: Daftar kata kunci penelusuran.
+- `requirements`: Daftar persyaratan dokumen.
+- `workflow`: Tahapan alur dan ketentuan verifikasi.
+- `estimated_time`: Jangka waktu evaluasi/penerbitan atau `null` jika belum tercantum.
+- `legal_basis`: Dasar hukum peraturan dan halaman/pasal.
+- `obligations`: Daftar ketentuan kewajiban pemegang izin/sertifikat.
+- `additional_info`: Catatan teknis tambahan atau keterbatasan dokumen lampiran.
+- `faq`: Daftar tanya jawab tervalidasi.
+- `module_url`: Tautan portal resmi (`https://peronhub.kemenhub.go.id/perizinan/` atau `https://sarana.djka.dephub.go.id/`).
+- `pic_name`: Nama unit pengampu (Direktorat Jenderal Perkeretaapian / Direktorat Prasarana).
+- `pic_contact`: Email resmi Helpdesk/PIC (`helpdesk.djka@kemenhub.go.id`).
+- `source_document`: Identitas dokumen sumber.
+- `effective_date`: Tanggal berlaku efektif.
+- `last_updated`: Tanggal pembaruan data.
+- `validation_status`: `'Tervalidasi'` atau `'Belum Tervalidasi'`.
+- `content_owner`: Unit pemilik informasi.
+- `in_catalog`: Penanda tampil pada grid tab Katalog Layanan (`boolean`).
+- `conflict_group`: Penanda kelompok konflik antarsumber bila ada (`string`).
+
+================================================================================
+9. KEBUTUHAN AI AGENT DAN ARSITEKTUR SISTEM
+================================================================================
+
+9.1 Arsitektur Teknis Prototipe
+- Frontend: React 19, TypeScript, Tailwind CSS v4 (`src/App.tsx`, `Header.tsx`, `ChatPanel.tsx`, `ResponseCard.tsx`, `CatalogPanel.tsx`, `GuardrailsView.tsx`).
+- Backend: Express (`server.ts`) berjalan pada port 3000 bersama Vite dev middleware (atau static build `dist/` di produksi).
+- Endpoint API:
+  * `GET /api/health` -> Pemeriksaan status server.
+  * `GET /api/services` -> Menyediakan daftar `KNOWLEDGE_BASE`.
+  * `POST /api/chat` -> Menerima `{ message, history, clarificationCount }`, menjalankan pencarian & guardrails, memanggil Gemini, memvalidasi respons, dan mengembalikan `{ response }`.
+- Model & Konfigurasi AI (`@google/genai`):
+  * `GEMINI_API_KEY` disimpan sebagai secret/environment variable sisi server dan tidak pernah diekspos ke frontend.
+  * Model utama: `gemini-4-hydrogen` dengan `thinkingConfig: { thinkingLevel: ThinkingLevel.LOW }`, `responseMimeType: 'application/json'`, dan `responseSchema` terstruktur.
+  * Fallback otomatis: Apabila pemanggilan atau parsing model utama gagal, backend otomatis memanggil `gemini-3.1-flash-lite` dengan `responseSchema` yang sama.
+
+9.2 Fungsi Logis Terimplementasi (`src/lib/knowledgeSearch.ts`)
+- `searchKnowledgeBase(query, records)`: Menyaring hanya record `'Tervalidasi'`, mengenali kueri ikhtisar perizinan (`isOverviewQuery`), menghitung skor kemiripan frasa/token dengan pembobotan kata generik, mendeteksi kueri ambigu, serta mendeteksi konflik antarsumber.
+- `getSourceReference(services)`: Mengambil metadata sumber yang dapat ditelusuri.
+- `getPICInformation(services)`: Mengembalikan `pic_name` dan `pic_contact` (default `helpdesk.djka@kemenhub.go.id`).
+- `detectOutOfAuthorityIntent(query)`: Mendeteksi permintaan di luar kewenangan (persetujuan resmi, perubahan status, validasi keabsahan dokumen, penyimpanan/pengiriman data pribadi, dan prompt injection).
+- `validateAnswerContext(rawResponse, searchResult, clarificationCount, authorityCheck)`: Memastikan tidak ada modul fiktif yang lolos, menghidrasi `module_url`, menjaga kelengkapan 9 modul pada kueri ikhtisar, mengunci sumber tervalidasi, membatasi klarifikasi maksimal 2 kali, serta memastikan `helpdesk.djka@kemenhub.go.id` selalu tersedia saat eskalasi.
+
+================================================================================
+10. BATASAN, GUARDRAILS, DAN KEAMANAN AI AGENT
+================================================================================
+
+10.1 Daftar Guardrails (GR-01 s.d. GR-15)
+Seluruh 15 guardrails dari PRD awal tetap dipertahankan dan ditegakkan melalui kombinasi `SYSTEM_INSTRUCTION` serta validasi deterministik di `server.ts` dan `knowledgeSearch.ts`, dengan penyesuaian pada GR-15:
+- GR-01 s.d. GR-14: Tidak mengarang syarat/biaya/waktu, hanya memakai sumber `'Tervalidasi'`, tidak memutuskan persetujuan/penolakan atau keabsahan dokumen, tidak mengubah status/data permohonan, tidak mengirim data pribadi, tidak menjadikan percakapan sebagai basis pengetahuan otomatis, membatasi klarifikasi maksimal 2 kali, serta jujur menyampaikan keterbatasan/kegagalan sistem.
+- GR-15 (Penyesuaian Prototipe): Agen hanya menampilkan kontak PIC/Helpdesk resmi yang telah ditetapkan dalam sistem yaitu `helpdesk.djka@kemenhub.go.id`, dan tidak boleh mengarang nomor telepon, WhatsApp, atau kontak tidak resmi lainnya.
+
+10.2 System Instruction Terimplementasi
+`SYSTEM_INSTRUCTION` pada `server.ts` mengarahkan peran PERONHUB BOT sebagai asisten informasi DJKA yang formal, ramah, hanya menggunakan konteks `hasil_pencarian_basis_pengetahuan`, menyertakan sumber, mengarahkan eskalasi ke `helpdesk.djka@kemenhub.go.id`, dan menolak mutlak seluruh tindakan di luar kewenangan.
+
+================================================================================
+11. KEBUTUHAN NON-FUNGSIONAL (NON-FUNCTIONAL REQUIREMENTS)
+================================================================================
+
+- NFR-01 (Keamanan): `GEMINI_API_KEY` hanya diakses di `server.ts`; validasi panjang input (maksimal 2.000 karakter) diterapkan pada `/api/chat`.
+- NFR-02 (Kinerja): Penggunaan payload ringkas pada kueri ikhtisar dan `ThinkingLevel.LOW` mempercepat respons AI sekaligus menghindari timeout.
+- NFR-03 (Usability): Tata letak 3 tab yang bersih, sambutan ramah dengan maskot PERONHUB BOT, dan 4 contoh pertanyaan siap klik.
+- NFR-04 (Responsivitas): Teruji pada viewport desktop (1440x900), tablet (768x1024), dan ponsel (390x844) tanpa horizontal overflow.
+- NFR-05 (Keandalan): Fallback otomatis antarmodel Gemini (`gemini-4-hydrogen` -> `gemini-3.1-flash-lite`) dan tombol kirim ulang pada antarmuka.
+- NFR-06 (Keterlacakan Informasi): Setiap jawaban substantif menyertakan daftar `Referensi Sumber` yang dapat langsung dibuka di Katalog Layanan.
+- NFR-07 (Privasi & Pelindungan Data): Tidak menyimpan riwayat percakapan ke basis data permanen atau menjadikannya data latih bersama.
+- NFR-08 (Pemeliharaan Informasi): Data terpusat di `src/data/knowledgeBase.ts` sehingga mudah diperbarui saat regulasi baru terbit.
+
+================================================================================
+12. SKENARIO PENGUJIAN DAN KRITERIA PENERIMAAN
+================================================================================
+
+12.1 Pengujian Otomatis (`src/lib/knowledgeSearch.test.ts`)
+Sebanyak 13 unit test otomatis melalui `node:test` telah lulus (13/13 pass) mencakup:
+- Kelengkapan 9 layanan Katalog PERON HUB beserta tautan portal perizinan vs sertifikasi dan kontak `helpdesk.djka@kemenhub.go.id`.
+- Validasi 4 kotak contoh pertanyaan bebas tanda kurung dan label `Sertifikasi Awak Sarana`.
+- Pengujian kueri ikhtisar `Perizinan Bidang Perkeretaapian` mengembalikan tepat 9 layanan PM 1 Tahun 2026 (`PH-01, PH-03, PH-04, PH-05, PH-06, PH-07, PH-08, PH-11, PH-12`).
+- Pencarian spesifik PM 1 Tahun 2026 (`PH-01`, `PH-03`) dan PM 18 Tahun 2023 (`PH-09`).
+- Transparansi keterbatasan data (`PH-02`), pengecualian status `Belum Tervalidasi` (TC-21), deteksi ambiguitas (TC-06), batas klarifikasi 2 kali (TC-19), penolakan di luar kewenangan (TC-15, TC-18), penyaringan modul fiktif (TC-14), serta penetapan kontak eskalasi `helpdesk.djka@kemenhub.go.id` (TC-20 diperbarui).
+
+12.2 Pengujian Aplikasi & Antarmuka (Browser Verification)
+- Verifikasi kompilasi (`npm run build`) dan pemeriksaan tipe TypeScript (`tsc --noEmit`) lulus tanpa galat.
+- Verifikasi visual dan fungsional melalui Chromium headless (`playwright-cli`) pada desktop, tablet, dan seluler memastikan gambar ikon PERONHUB BOT termuat, 4 kotak contoh pertanyaan bekerja, Detail Layanan menampilkan tautan portal & helpdesk, serta panggilan AI menghasilkan respons terstruktur dengan 0 galat konsol.
+
+================================================================================
+13. EVALUASI, VALIDASI LANJUTAN, DAN KETENTUAN PENUTUP
+================================================================================
+
+13.1 Hal yang Masih Perlu Validasi Lanjutan Sebelum Produksi Penuh
+1. Penambahan lampiran rincian persyaratan dan jangka waktu resmi untuk `PH-02` (Izin Pembangunan Perkeretaapian Khusus) serta pasal PM 4 Tahun 2017 yang tidak diubah pada PM 18 Tahun 2023 (termasuk format logbook).
+2. Konfirmasi operasional mengenai kebijakan penyimpanan log percakapan, analitik penggunaan, dan retensi data bersama pengelola PERON HUB dan Pusdatin Kemenhub.
+3. Pengujian UAT formal bersama unit pemilik layanan DJKA untuk memvalidasi skor kualitas jawaban (target >= 4 dari skala 5) serta menetapkan target SLA waktu respons resmi.
+
+13.2 Penutup
+Dokumen PRD v2.0 ini merekam kondisi aktual prototipe PERONHUB BOT yang telah berhasil dibangun, diuji secara unit maupun end-to-end dengan model Gemini serta regulasi PM 1 Tahun 2026 dan PM 18 Tahun 2023. Dokumen ini menjadi acuan terbaru bagi evaluasi UAT, kelengkapan basis pengetahuan regulasi, dan keputusan integrasi operasional di lingkungan DJKA Kementerian Perhubungan.

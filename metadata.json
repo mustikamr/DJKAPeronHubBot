@@ -1,0 +1,6 @@
+{
+  "name": "PERONHUB BOT - Asisten Layanan DJKA",
+  "description": "Prototipe asisten informasi berbasis AI untuk layanan Portal PERON HUB Direktorat Jenderal Perkeretaapian (DJKA) menggunakan basis pengetahuan terstruktur dan inferensi Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
